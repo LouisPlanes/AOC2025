@@ -9,6 +9,7 @@ mod day6;
 mod day7;
 mod day8;
 mod day9;
+mod day10;
 
 
 fn main() -> Result<()> {
@@ -24,12 +25,13 @@ fn main() -> Result<()> {
             1 => Ok(day1::execute()?),
             2 => Ok(day2::execute()?),
             3 => Ok(day3::execute()?),
-            4 => Ok(day4::execute()?),
-            5 => Ok(day5::execute()?),
-            6 => Ok(day6::execute()?),
-            7 => Ok(day7::execute()?),
-            8 => Ok(day8::execute()?),
-            9 => Ok(day9::execute()?),
+            4 => day4::execute(),
+            5 => day5::execute(),
+            6 => day6::execute(),
+            7 => day7::execute(),
+            8 => day8::execute(),
+            9 => day9::execute(),
+            10 => day10::execute(),
             _ => {
                 println!("Unknown day!");
                 Ok(())
